@@ -77,11 +77,11 @@ internal class Program
         //student.displayRole();
         //staff.displayRole();
 
-        //Chef chef = new Chef("rishabh", 101);
-        //Waiter waiter = new Waiter("uday", 102);
+        Chef chef = new Chef("rishabh", 101);
+        Waiter waiter = new Waiter("uday", 102);
 
-        //chef.PerformDuties();
-        //waiter.PerformDuties();
+        chef.PerformDuties();
+        waiter.PerformDuties();
 
         //ElectricVehicle electricVehicle = new ElectricVehicle("Tesla Model 3", 260);
         //PetrolVehicle patrolVehicle = new PetrolVehicle("Honda City", 210);
